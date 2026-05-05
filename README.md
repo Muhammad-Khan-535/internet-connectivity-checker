@@ -445,3 +445,4 @@ The following enhancements could further improve the application:
 ## License
 
 MIT License
+"# internet-connectivity-checker" 
