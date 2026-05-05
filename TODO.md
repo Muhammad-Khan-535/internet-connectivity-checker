@@ -1,0 +1,1 @@
+# TODO: Run both frontend and backend on npm run dev\n\n## Steps:\n1. [x] Install concurrently at root (done)\n2. [x] Update root package.json with \"dev\" script\n3. [x] Test `npm run dev` (backend running on :5000, frontend starting after wait-on)\n4. [x] Complete task\n\nFrontend should now load at http://localhost:3000. Dev servers running concurrently!
