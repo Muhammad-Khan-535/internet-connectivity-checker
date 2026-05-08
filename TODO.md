@@ -1,1 +1,8 @@
-# TODO: Run both frontend and backend on npm run dev\n\n## Steps:\n1. [x] Install concurrently at root (done)\n2. [x] Update root package.json with \"dev\" script\n3. [x] Test `npm run dev` (backend running on :5000, frontend starting after wait-on)\n4. [x] Complete task\n\nFrontend should now load at http://localhost:3000. Dev servers running concurrently!
+# TODO - Email alert custom recipient/message
+
+- [ ] Add DB support for custom alert message (and optionally recipient override if needed)
+- [ ] Update backend to store/retrieve custom message and include it in disconnection email body
+- [ ] Update frontend Email Alert Settings UI with “Custom message” textarea
+- [ ] Wire frontend save/load to backend via existing `/api/email-config`
+- [ ] Update backend test-email endpoint to include custom message
+- [ ] Quick manual test: configure email + message, disconnect for >5 minutes, verify email content

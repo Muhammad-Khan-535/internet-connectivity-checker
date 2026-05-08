@@ -11,13 +11,15 @@
   },
   "dependencies": {
     "express": "^4.22.1",
+    "nodemailer": "^8.0.7",
     "pkg": "^5.8.1",
     "sqlite3": "^5.1.7"
   },
   "scripts": {
     "start": "node app.js",
     "build": "pkg .",
-    "dev": "node app.js"
+    "dev": "node app.js",
+    "start:both": "concurrently \"cd backend && npm start\" \"cd frontend && npm start\""
   },
   "devDependencies": {
     "concurrently": "^9.2.1",

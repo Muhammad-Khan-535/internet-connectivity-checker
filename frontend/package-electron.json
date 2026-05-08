@@ -1,0 +1,8 @@
+{
+  "name": "Internet Connectivity Checker",
+  "version": "1.0.0",
+  "main": "public/electron.js",
+  "scripts": {
+    "start": "node public/electron.js"
+  }
+}

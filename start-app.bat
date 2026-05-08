@@ -2,18 +2,20 @@
 echo Starting Internet Connectivity Checker...
 echo.
 
-REM Start backend server
-start "Backend Server" cmd /k "cd /d %~dp0backend && node server.js"
+echo Starting backend server...
+start "Backend Server" cmd /k "cd backend && npm start"
 
-REM Wait a moment for backend to start
-timeout /t 3 /nobreak >nul
+echo Starting frontend server...
+start "Frontend Server" cmd /k "cd frontend && npm start"
 
-REM Start frontend
-start "Frontend" cmd /k "cd /d %~dp0frontend && npm start"
-
+echo.
 echo Application is starting...
 echo Frontend will open in your default browser at http://localhost:3000
 echo Backend server is running at http://localhost:5000
 echo.
+
+timeout /t 3 >nul
+start http://localhost:3000
+
 echo Press any key to close this window...
 pause >nul
